@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intent_string">Abrir em WebView restrito</string>
+    <string name="title_location_permission">Permissão de localização</string>
+    <string name="text_location_permission">Conceda a permissão de localização e toque no botão novamente.</string>
+    <string name="error_no_gps">Ative o GPS</string>
+    <string name="no_app_installed">Nenhum app instalado</string>
+    <string name="title_open_link">Abrir link</string>
+    <string name="text_open_link">Abrir no navegador externo? %s</string>
+    <string name="text_warning_link">AVISO: Este link não é seguro!</string>
+    <string name="dialog_StarOnGitHub">Você gosta deste app? Por favor, dê uma estrela no GitHub ou compre um café para o desenvolvedor via PayPal.</string>
+    <string name="dialog_Later_button">Talvez depois</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="intent_string">制限付き WebView で開く</string>
+    <string name="title_location_permission">位置情報の権限</string>
+    <string name="text_location_permission">位置情報の権限を許可してから、もう一度ボタンを押してください。</string>
+    <string name="error_no_gps">GPS を有効にしてください</string>
+    <string name="no_app_installed">対応するアプリがインストールされていません</string>
+    <string name="title_open_link">リンクを開く</string>
+    <string name="text_open_link">外部ブラウザで開きますか？ %s</string>
+    <string name="text_warning_link">警告: このリンクは安全ではありません。</string>
+    <string name="dialog_StarOnGitHub">このアプリが気に入りましたか？GitHub でスターを付けるか、PayPal で開発者にコーヒーを贈ってください。</string>
+    <string name="dialog_Later_button">あとで</string>
+</resources>
